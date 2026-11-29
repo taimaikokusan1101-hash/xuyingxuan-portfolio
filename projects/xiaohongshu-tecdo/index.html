@@ -10,46 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./project.css" />
-    <style>
-      .batch-visual { display:grid; grid-template-columns:1.15fr .85fr; gap:8px; padding:8px; border:1px solid var(--line); background:#151515; }
-      .batch-visual__table { min-height:440px; padding:18px; display:flex; flex-direction:column; justify-content:space-between; background:linear-gradient(145deg,#282828,#101010); }
-      .batch-visual__table>span,.batch-visual__meta span,.process-card__kicker,.sample-label { color:var(--red); font-size:10px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; }
-      .batch-visual__table strong { max-width:6em; font-size:clamp(36px,5vw,78px); line-height:.9; letter-spacing:-.06em; }
-      .batch-visual__rows { display:grid; gap:6px; }
-      .batch-visual__rows i { min-height:32px; padding:8px 10px; display:flex; align-items:center; border:1px solid rgba(252,250,245,.17); color:#c9c7c1; font-size:11px; font-style:normal; }
-      .batch-visual__covers { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
-      .batch-visual__covers img { width:100%; height:100%; min-height:216px; display:block; object-fit:cover; }
-      .batch-visual__meta { grid-column:1 / -1; padding:4px 6px 0; display:flex; justify-content:space-between; color:var(--muted); font-size:10px; }
-      .process-media--content { min-height:330px; aspect-ratio:auto; display:block; cursor:default; }
-      .process-media--content::after { display:none; }
-      .process-media--content:hover,.process-media--content:focus-visible { transform:none; }
-      .process-card { position:relative; z-index:1; min-height:276px; display:flex; flex-direction:column; justify-content:space-between; }
-      .process-card strong { max-width:11em; margin-top:34px; display:block; font-size:clamp(28px,3.5vw,58px); line-height:.96; letter-spacing:-.055em; }
-      .process-card p { max-width:34em; margin:20px 0 0; color:#c8c6c1; font-size:14px; line-height:1.5; }
-      .process-card__list { margin:26px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:7px; list-style:none; }
-      .process-card__list li { padding:7px 9px; border:1px solid rgba(252,250,245,.28); color:#d9d7d1; font-size:11px; }
-      .process-media--content .workflow-table { position:relative; z-index:1; width:100%; height:auto; display:block; object-fit:contain; }
-      .cover-array { position:relative; z-index:1; display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
-      .cover-array figure { margin:0; }
-      .cover-array img { width:100%; aspect-ratio:4 / 5; display:block; object-fit:cover; }
-      .cover-array figcaption { margin-top:5px; color:#cfccc5; font-size:10px; }
-      .sample-gallery { margin-top:48px; display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:10px; }
-      .sample-gallery figure { margin:0; }
-      .sample-gallery img { width:100%; aspect-ratio:4 / 5; display:block; object-fit:cover; border:1px solid var(--line); }
-      .sample-gallery figcaption { margin-top:8px; color:var(--muted); font-size:11px; }
-      .sample-gallery figcaption b { color:var(--paper); }
-      .sample-gallery__note { margin-top:14px; color:var(--muted); font-size:12px; line-height:1.45; }
-      .outcomes .comparison-grid { margin-top:48px; }
-      .outcomes .solo-video__layout { margin-top:96px; }
-      @media (max-width:1100px) { .sample-gallery { grid-template-columns:repeat(3,minmax(0,1fr)); } }
-      @media (max-width:809px) {
-        .batch-visual { grid-template-columns:1fr; }
-        .batch-visual__table { min-height:330px; }
-        .batch-visual__covers img { min-height:180px; }
-        .sample-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 10px; }
-        .outcomes .solo-video__layout { margin-top:68px; }
-      }
-    </style>
+
   </head>
   <body>
     <a class="skip-link" href="#main">跳到主要内容</a>
@@ -62,56 +23,75 @@
         <div class="hero__copy reveal">
           <p class="eyebrow">REDNOTE × TEC-DO · SHORT-FORM CONTENT WORKFLOW</p>
           <h1 id="project-title"><span class="hero__client">小红书 × 钛动</span><span class="hero__title-line">海外短视频</span><span class="hero__title-line">内容工作流</span></h1>
-          <p class="hero__summary">从一批内容需求出发，批量完成素材筛选、信息整理与封面制作，并通过人工复核保证交付准确。</p>
+          <p class="hero__summary">从首批 50 条内容需求出发，我完成素材筛选、信息整理与封面制作，并在后续批次中整理 AI 辅助流程和人工质检方法。</p>
           <ul class="role-tags" aria-label="我的职责"><li>素材筛选</li><li>批量封面制作</li><li>AI 辅助流程</li><li>内容质检</li></ul>
-          <p class="media-note" style="max-width:42em;margin-top:26px;color:#c8c6c1;font-size:15px;">这是面向海外用户的短视频内容项目。我作为第一批接手成员，参与早期规则磨合与前期任务执行，后期承担整体流程把控与最终质检。项目涉及不同类别、语言和画幅要求，需要在批量处理的同时保持素材、封面和记录一一对应。</p>
         </div>
         <div class="hero__media reveal">
-          <div class="media-label"><span>BATCH OVERVIEW</span><span>50 REQUESTS / SAMPLES</span></div>
-          <div class="batch-visual" aria-label="脱敏后的批次字段示意和真实封面样本">
-            <div class="batch-visual__table"><span>DE-IDENTIFIED BATCH MAP</span><strong>50<br />条需求</strong><div class="batch-visual__rows"><i>类别 / 语言 / 画幅</i><i>素材 / ID / 命名</i><i>封面 / 视频 / 质检</i></div></div>
-            <div class="batch-visual__covers"><img src="../xiaohongshu/cover-final-83.png" alt="83 号真实封面样本" /><img src="../xiaohongshu/cover-example-81.png" alt="81 号真实封面样本" /></div>
-            <div class="batch-visual__meta"><span>REAL SAMPLES</span><span>83 / 81</span></div>
+          <div class="media-label"><span>BATCH OVERVIEW</span><span>INITIAL BRIEF / 50 REQUESTS</span></div>
+          <div class="batch-visual" aria-label="首批需求规模与后续批次真实封面样本">
+            <div class="batch-visual__brief" aria-label="首批 50 条需求">
+              <span class="brief-kicker">首批需求</span>
+              <strong>50</strong>
+              <span class="brief-unit">条需求</span>
+              <p>最初甲方任务量</p>
+            </div>
+            <div class="batch-visual__samples">
+              <span class="sample-label">后续批次封面样本</span>
+              <div class="cover-wall" aria-label="8 张真实封面组成的连续封面墙">
+                <figure><img src="../xiaohongshu/cover-batch-10.webp" alt="后续批次 10 号真实封面" width="900" height="1200" decoding="async" /><figcaption>10</figcaption></figure>
+                <figure><img src="../xiaohongshu/cover-batch-22.webp" alt="后续批次 22 号真实封面" width="900" height="1200" decoding="async" /><figcaption>22</figcaption></figure>
+                <figure><img src="../xiaohongshu/cover-batch-23.webp" alt="后续批次 23 号真实封面" width="900" height="1200" decoding="async" /><figcaption>23</figcaption></figure>
+                <figure><img src="../xiaohongshu/cover-batch-27.webp" alt="后续批次 27 号真实封面" width="900" height="1200" decoding="async" /><figcaption>27</figcaption></figure>
+                <figure><img src="../xiaohongshu/cover-batch-28.webp" alt="后续批次 28 号真实封面" width="900" height="1200" decoding="async" /><figcaption>28</figcaption></figure>
+                <figure><img src="../xiaohongshu/cover-batch-32.webp" alt="后续批次 32 号真实封面" width="900" height="1200" decoding="async" /><figcaption>32</figcaption></figure>
+                <figure><img src="../xiaohongshu/cover-batch-33.webp" alt="后续批次 33 号真实封面" width="900" height="1200" decoding="async" /><figcaption>33</figcaption></figure>
+                <figure><img src="../xiaohongshu/cover-batch-34.webp" alt="后续批次 34 号真实封面" width="900" height="1200" decoding="async" /><figcaption>34</figcaption></figure>
+              </div>
+            </div>
           </div>
         </div>
         <nav class="section-index reveal" aria-label="项目内容目录"><a href="#overview"><b>01</b>项目与角色</a><a href="#shift"><b>02</b>50 条需求</a><a href="#workflow"><b>03</b>前期工作流</a><a href="#outcomes"><b>04</b>制作成果</a><a href="#qc-case"><b>05</b>质检总结</a></nav>
       </section>
 
       <section class="overview section-shell" id="overview" aria-labelledby="overview-title">
-        <header class="section-heading reveal"><p class="section-number">01 / PROJECT &amp; ROLE</p><div><h2 id="overview-title">项目与我的角色</h2><p>先说明需求从哪里开始，以及我在前期执行和后期把控中的位置。</p></div></header>
+        <header class="section-heading reveal"><p class="section-number">01 / PROJECT &amp; ROLE</p><div><h2 id="overview-title">项目与我的角色</h2><p>我从首批任务接手，完成素材、信息与封面的前期交付，并在后续批次参与流程把控与最终质检。</p></div></header>
         <div class="metrics"><article class="metric reveal"><strong>50</strong><h3>首批甲方需求</h3><p>项目最初从这一批内容需求开始推进，覆盖不同类别、语言和素材规范。</p></article><article class="metric reveal"><strong>首批</strong><h3>接手成员</h3><p>参与早期规则磨合，在实际执行中整理筛选、命名和交付要求。</p></article><article class="metric reveal"><strong>前期</strong><h3>素材＋信息＋封面</h3><p>将每条内容整理为可追踪、可继续进入视频制作的记录，后期负责流程把控与最终质检。</p></article></div>
       </section>
 
       <section class="shift section-shell" id="shift" aria-labelledby="shift-title">
-        <header class="section-heading reveal"><p class="section-number">02 / FROM 50 REQUESTS</p><div><h2 id="shift-title">从 50 条需求开始，建立批量处理方法</h2><p>首批需求覆盖不同内容类别、语言和素材规范。早期需要逐条确认，我在执行中逐步整理判断规则，让工具辅助重复步骤，并保留人工筛选和复核。</p></div></header>
-        <div class="shift-grid"><article class="shift-panel reveal"><div class="shift-panel__top"><span>EARLY STAGE</span><b>早期</b></div><h3>逐条搜集和确认</h3><ul><li>逐条搜集素材，确认类别、语言、画幅与内容适配。</li><li>字段与命名依赖人工填写，封面和交付信息分别核对。</li><li>规则还在磨合，批次经验没有形成统一的检查方式。</li></ul></article><div class="shift-arrow reveal" aria-hidden="true"><span>规则整理</span><b>→</b><span>人工复核</span></div><article class="shift-panel shift-panel--after reveal"><div class="shift-panel__top"><span>MATURE FLOW</span><b>调整后</b></div><h3>批量处理，逐条复核</h3><ul><li>先拆解类别、语言、画幅和内容标准，再执行筛选。</li><li>借助豆包、Codex 等工具辅助链接、ID、命名及批次信息整理。</li><li>封面质量、素材适配和最终交付仍由人工判断。</li></ul></article></div>
-      </section>
-
-      <section class="workflow section-shell" id="workflow" aria-labelledby="workflow-title">
-        <header class="section-heading reveal"><p class="section-number">03 / FRONT-END WORKFLOW</p><div><h2 id="workflow-title">前期内容工作流</h2><p>前期任务是一条从需求拆解到批次交接的连续流程。表格示意已脱敏，只保留公开展示所需的字段结构。</p></div></header>
-        <figure class="workflow-evidence reveal"><button class="evidence-media" type="button" data-image-src="../xiaohongshu/workflow-table-sanitized.png" data-placeholder-title="脱敏字段示意" data-placeholder-detail="仅保留类别、描述、难易程度、需求来源、代理与素材链接等字段结构，已移除内部链接和具体项目数据。" aria-label="放大查看脱敏字段示意"><img src="../xiaohongshu/workflow-table-sanitized.png" alt="脱敏后的字段示意表格" width="1774" height="887" loading="lazy" decoding="async" /><span>点击放大 ↗</span></button><figcaption><b>脱敏后的字段示意</b><span>类别 · 描述 · 难易程度 · 需求来源 · 素材链接</span></figcaption></figure>
-        <div class="workflow-list">
-          <article class="workflow-step reveal"><div class="workflow-step__copy"><span class="step-index">A</span><p class="eyebrow">REQUIREMENT BREAKDOWN</p><h3>需求拆解</h3><p>接收甲方批次要求，明确内容类别、目标语言、画幅、素材限制及交付字段，把需求拆成可执行规则。</p><ul><li>类别与语言</li><li>画幅与素材标准</li><li>交付字段</li></ul></div><div class="process-media process-media--content" style="pointer-events:none;cursor:default"><div class="process-card"><span class="process-card__kicker">RULE CARD / DE-IDENTIFIED</span><strong>把一批要求拆成一张可执行清单</strong><p>公开展示保留规则关系，不展示内部链接、成片 ID、博主私人信息或客户完整数据。</p><ul class="process-card__list"><li>内容类别</li><li>目标语言</li><li>画幅</li><li>素材限制</li><li>交付字段</li></ul></div></div></article>
-          <article class="workflow-step reveal"><div class="workflow-step__copy"><span class="step-index">B</span><p class="eyebrow">SOURCE SCREENING</p><h3>素材搜集与筛选</h3><p>围绕内容方向搜集素材，检查类别、语言、画幅、原创性及内容可用性，排除重复或不符合要求的素材。</p><ul><li>搜集与初筛</li><li>为什么选</li><li>为什么排除</li></ul></div><div class="process-media process-media--content" style="pointer-events:none;cursor:default"><div class="process-card"><span class="process-card__kicker">SCREENING LOGIC</span><strong>先判断适配，再记录结果</strong><p>素材是否合适由人工判断，工具负责整理可重复的信息，筛选理由保持可追踪。</p><ul class="process-card__list"><li>类别匹配</li><li>语言匹配</li><li>画幅合格</li><li>内容可用</li><li>排除重复</li></ul></div></div></article>
-          <article class="workflow-step reveal"><div class="workflow-step__copy"><span class="step-index">C</span><p class="eyebrow">DATA &amp; DOWNLOAD</p><h3>信息整理与下载</h3><p>整理素材链接、博主名称、ID、搜索框内容和规范命名；下载素材并截取关键帧，保证记录可追踪。</p><ul><li>链接与 ID</li><li>搜索框与命名</li><li>下载与关键帧</li></ul></div><button class="process-media process-media--content" type="button" data-image-src="../xiaohongshu/workflow-table-sanitized.png" data-placeholder-title="脱敏字段示意" data-placeholder-detail="仅保留字段结构，已移除内部链接和具体项目数据。" aria-label="放大查看脱敏字段示意"><img class="workflow-table" src="../xiaohongshu/workflow-table-sanitized.png" alt="脱敏字段示意表格" loading="lazy" decoding="async" /></button></article>
-          <article class="workflow-step reveal"><div class="workflow-step__copy"><span class="step-index">D</span><p class="eyebrow">BATCH COVER DESIGN</p><h3>批量封面制作</h3><p>根据每条视频的内容重点选择关键帧、组织标题和画面。提示词辅助重复处理，人物遮挡、文字可读性与视觉质量由人工复核。</p><ul><li>关键帧选择</li><li>标题层级</li><li>缩略图可读性</li></ul></div><div class="process-media process-media--content" style="pointer-events:none;cursor:default"><div class="cover-array"><figure><img src="../xiaohongshu/cover-final-83.png" alt="83 号节日人物封面" loading="lazy" /><figcaption>83 / 节日人物</figcaption></figure><figure><img src="../xiaohongshu/cover-example-81.png" alt="81 号瀑布旅行封面" loading="lazy" /><figcaption>81 / 旅行</figcaption></figure><figure><img src="../xiaohongshu/cover-52.png" alt="52 号美甲封面" loading="lazy" /><figcaption>52 / 美甲</figcaption></figure><figure><img src="../xiaohongshu/cover-17.png" alt="17 号舞蹈封面" loading="lazy" /><figcaption>17 / 舞蹈</figcaption></figure><figure><img src="../xiaohongshu/cover-43.png" alt="43 号人物封面" loading="lazy" /><figcaption>43 / 人物</figcaption></figure><figure><img src="../xiaohongshu/cover-78.png" alt="78 号户外封面" loading="lazy" /><figcaption>78 / 户外</figcaption></figure></div></div></article>
-          <article class="workflow-step reveal"><div class="workflow-step__copy"><span class="step-index">E</span><p class="eyebrow">HANDOFF &amp; QC</p><h3>批次复核与交接</h3><p>逐条核对素材、编号、命名、封面和表格是否对应，将整理好的批次准确交接到后续视频制作阶段。</p><ul><li>素材与编号</li><li>封面与记录</li><li>交接前复核</li></ul></div><div class="process-media process-media--content" style="pointer-events:none;cursor:default"><div class="process-card"><span class="process-card__kicker">HANDOFF CHECK</span><strong>每条记录都能继续进入制作</strong><p>交付前把素材、信息、封面和表格记录放在同一条对应关系里，再由人工做最终确认。</p><ul class="process-card__list"><li>素材</li><li>编号</li><li>命名</li><li>封面</li><li>表格记录</li></ul></div></div></article>
+        <header class="section-heading reveal"><p class="section-number">02 / FROM 50 REQUESTS</p><div><h2 id="shift-title">首批 50 条需求，逐条留下记录</h2><p>从需求字段到连续编号完成记录，批量工作保留了可追踪的对应关系。以下为两张真实脱敏截图。</p></div></header>
+        <div class="batch-proof">
+          <figure class="batch-proof__item reveal" id="task-evidence"><button class="evidence-media evidence-media--wide" type="button" data-image-src="../xiaohongshu/task-table-real.png" data-placeholder-title="前期任务表截图" data-placeholder-detail="真实脱敏任务表：展示一级类目、制作人、语言、录屏封面、博主名称、片头 Hook 与片尾 Hook 等字段。" aria-label="放大查看前期任务表截图"><img src="../xiaohongshu/task-table-real.png" alt="真实脱敏前期任务表截图" width="2552" height="1402" loading="lazy" decoding="async" /><span>查看真实截图 ↗</span></button><figcaption><b>证据 01 / 前期任务表</b><span>任务字段与内容需求入口 · 敏感信息已遮盖</span></figcaption></figure>
+          <figure class="batch-proof__item reveal" id="completion-evidence"><button class="evidence-media evidence-media--wide" type="button" data-image-src="../xiaohongshu/batch-completion-real.png" data-placeholder-title="连续编号完成截图" data-placeholder-detail="真实脱敏完成记录：连续编号对应成片、审核意见、搜索框内容、ID 与命名字段，展示批量交付如何逐条对应。" aria-label="放大查看连续编号完成截图"><img src="../xiaohongshu/batch-completion-real.png" alt="真实脱敏连续编号完成结果截图" width="2546" height="1356" loading="lazy" decoding="async" /><span>查看真实截图 ↗</span></button><figcaption><b>证据 02 / 连续编号完成</b><span>按连续编号核对成片、审核意见与命名字段</span></figcaption></figure>
         </div>
       </section>
 
+      <section class="workflow section-shell" id="workflow" aria-labelledby="workflow-title">
+        <header class="section-heading reveal"><p class="section-number">03 / FRONT-END WORKFLOW</p><div><h2 id="workflow-title">前期内容工作流</h2><p>封面制作与素材整理共同构成前期交付，五个步骤按实际执行顺序衔接。</p></div></header>
+        <ol class="flow-steps">
+          <li class="flow-step reveal"><span class="flow-step__number">01 / BRIEF</span><h3>需求拆解</h3><p>我把类别、语言、画幅和交付字段拆成可执行清单。</p><div class="flow-step__evidence">对应证据：类目、语言、封面与 Hook 字段。<br /><a href="#task-evidence">查看前期任务表 ↗</a></div></li>
+          <li class="flow-step reveal"><span class="flow-step__number">02 / SCREENING</span><h3>素材搜集与筛选</h3><p>我围绕内容方向搜集素材，按类别、语言和画幅筛选可用内容。</p><div class="flow-step__evidence">对应证据：任务表中的内容类别与素材记录。<br /><a href="#task-evidence">查看素材记录 ↗</a></div></li>
+          <li class="flow-step reveal"><span class="flow-step__number">03 / ORGANIZE</span><h3>链接、ID、命名及下载整理</h3><p>我整理素材链接、ID、搜索框内容与规范命名，再按编号下载归档。</p><div class="flow-step__evidence">对应证据：连续编号中的成片与命名字段。<br /><a href="#completion-evidence">查看连续编号记录 ↗</a></div></li>
+          <li class="flow-step reveal"><span class="flow-step__number">04 / COVER</span><h3>批量封面制作</h3><p>我按内容重点选关键帧、组织标题，并检查人物呈现与缩略图可读性。</p><div class="flow-step__evidence"><div class="flow-step__thumbs"><img src="../xiaohongshu/cover-final-83.png" alt="83 号后续批次封面缩略图" width="1086" height="1448" loading="lazy" /><img src="../xiaohongshu/cover-example-81.png" alt="81 号后续批次封面缩略图" width="1086" height="1448" loading="lazy" /></div>对应证据：83 / 81 号后续批次封面。<br /><a href="#batch-covers">查看批量封面成果 ↗</a></div></li>
+          <li class="flow-step reveal"><span class="flow-step__number">05 / HANDOFF</span><h3>人工复核与交接</h3><p>我逐条核对素材、编号、命名、封面和表格记录，再交接到视频制作。</p><div class="flow-step__evidence">对应证据：连续编号记录中的交付与审核状态。<br /><a href="#completion-evidence">查看完成记录 ↗</a></div></li>
+        </ol>
+        <details class="field-guide reveal"><summary>字段结构辅助说明 ↗</summary><figure><button class="evidence-media" type="button" data-image-src="../xiaohongshu/workflow-table-sanitized.png" data-placeholder-title="字段结构辅助说明" data-placeholder-detail="辅助说明图；真实批次证据见上方任务表与连续编号完成记录。" aria-label="放大查看字段结构辅助说明"><img src="../xiaohongshu/workflow-table-sanitized.png" alt="字段结构辅助说明图" width="1774" height="887" loading="lazy" decoding="async" /><span>放大查看 ↗</span></button><figcaption>仅用于解释字段结构，真实批次证据见上一章节。</figcaption></figure></details>
+      </section>
+
       <section class="outcomes section-shell" id="outcomes" aria-labelledby="outcomes-title">
-        <header class="section-heading reveal"><p class="section-number">04 / PRODUCTION OUTCOMES</p><div><h2 id="outcomes-title">制作成果与样本</h2><p>三种样本分别证明单条封面的视觉判断、批量封面的执行能力，以及独立视频的处理能力；它们不被拼成一条虚构的制作链。</p></div></header>
-        <div class="comparison-note reveal"><span>SAME CONTENT</span><p>83 号原画面 ↔ 83 号最终封面</p></div>
+        <header class="section-heading reveal"><p class="section-number">04 / PRODUCTION OUTCOMES</p><div><h2 id="outcomes-title">制作成果与样本</h2><p>从单条封面判断，到不同主题的批量成果，再到独立视频样本，分别展示我的制作实践。</p></div></header>
+        <div class="outcomes-module outcomes-module--single"><div class="outcomes-module__heading reveal"><span>A / SINGLE COVER CASE</span><h3>83 号封面制作案例</h3><p>从同一条内容的原画面出发，突出人物与节日氛围，形成最终封面。</p></div>
         <div class="comparison-grid"><figure class="comparison-item reveal"><button class="real-media" type="button" data-image-src="../xiaohongshu/cover-source-83.jpg" data-placeholder-title="83 号原画面" data-placeholder-detail="与右侧最终封面属于同一条 83 号内容。" aria-label="放大查看 83 号原画面"><img src="../xiaohongshu/cover-source-83.jpg" alt="83 号内容的原始竖版画面" width="720" height="1280" loading="lazy" decoding="async" /><span>查看原图 ↗</span></button><figcaption><b>BEFORE / 83 号原画面</b><span>同一条内容</span></figcaption></figure><div class="comparison-arrow reveal" aria-hidden="true">→</div><figure class="comparison-item reveal"><button class="real-media" type="button" data-image-src="../xiaohongshu/cover-final-83.png" data-placeholder-title="83 号最终封面" data-placeholder-detail="由左侧原画面制作的 83 号最终封面。" aria-label="放大查看 83 号最终封面"><img src="../xiaohongshu/cover-final-83.png" alt="83 号内容制作完成后的竖版封面" width="1086" height="1448" loading="lazy" decoding="async" /><span>查看原图 ↗</span></button><figcaption><b>AFTER / 83 号最终封面</b><span>同一条内容</span></figcaption></figure></div>
-        <div class="sample-gallery reveal" aria-label="批量封面阵列"><figure><img src="../xiaohongshu/cover-final-83.png" alt="83 号节日人物封面" loading="lazy" /><figcaption><b>83</b> / 节日人物</figcaption></figure><figure><img src="../xiaohongshu/cover-example-81.png" alt="81 号瀑布旅行封面" loading="lazy" /><figcaption><b>81</b> / 旅行</figcaption></figure><figure><img src="../xiaohongshu/cover-52.png" alt="52 号美甲封面" loading="lazy" /><figcaption><b>52</b> / 美甲</figcaption></figure><figure><img src="../xiaohongshu/cover-17.png" alt="17 号舞蹈封面" loading="lazy" /><figcaption><b>17</b> / 舞蹈</figcaption></figure><figure><img src="../xiaohongshu/cover-43.png" alt="43 号人物封面" loading="lazy" /><figcaption><b>43</b> / 人物</figcaption></figure><figure><img src="../xiaohongshu/cover-78.png" alt="78 号户外封面" loading="lazy" /><figcaption><b>78</b> / 户外</figcaption></figure></div>
-        <p class="sample-gallery__note reveal">批量阵列展示不同主题下的编号对应、画面质量和批次交付一致性。所有公开样本均去除内部链接、成片 ID 和私人信息。</p>
-        <div class="solo-video__layout"><div class="video-slot solo-video__player reveal" data-video-src="../xiaohongshu/video-edit-example.mp4" data-poster-src="../xiaohongshu/video-edit-example-poster.png" aria-label="独立美甲视频缩减样本"><img src="../xiaohongshu/video-edit-example-poster.png" alt="独立美甲视频缩减样本封面" width="506" height="900" loading="lazy" decoding="async" /></div><div class="solo-video__copy reveal"><span>INDEPENDENT VIDEO SAMPLE</span><h3>独立美甲视频缩减</h3><p>展示一条独立美甲视频的缩减结果，保留内容重点、处理节奏并完成输出。它与 83 号封面不是同一条内容。</p><ul><li>内容：美甲视频</li><li>性质：独立视频缩减样本</li><li>播放：默认静音，提供清楚的播放控制</li></ul></div></div>
+        <p class="evidence-note reveal">设计判断：保留人物面部与服装特征，让英文标题避开面部，并用色彩与字号建立缩略图下的阅读顺序。</p>
+        </div>
+        <div class="outcomes-module outcomes-module--array" id="batch-covers"><div class="outcomes-module__heading reveal"><span>B / BATCH COVER RESULTS</span><h3>批量封面成果</h3><p>后续批次中的不同主题封面，保留真实编号，展示批量制作中的视觉一致性。</p></div><div class="sample-gallery reveal" aria-label="后续批次封面阵列"><figure><img src="../xiaohongshu/cover-final-83.png" alt="83 号节日人物封面" loading="lazy" /><figcaption><b>83</b> / 节日人物</figcaption></figure><figure><img src="../xiaohongshu/cover-example-81.png" alt="81 号瀑布旅行封面" loading="lazy" /><figcaption><b>81</b> / 旅行</figcaption></figure><figure><img src="../xiaohongshu/cover-52.png" alt="52 号美甲封面" loading="lazy" /><figcaption><b>52</b> / 美甲</figcaption></figure><figure><img src="../xiaohongshu/cover-17.png" alt="17 号舞蹈封面" loading="lazy" /><figcaption><b>17</b> / 舞蹈</figcaption></figure><figure><img src="../xiaohongshu/cover-43.png" alt="43 号人物封面" loading="lazy" /><figcaption><b>43</b> / 人物</figcaption></figure><figure><img src="../xiaohongshu/cover-78.png" alt="78 号户外封面" loading="lazy" /><figcaption><b>78</b> / 户外</figcaption></figure></div><p class="sample-gallery__note reveal">后续批次封面样本用于说明不同主题下的编号对应、画面质量和交付一致性；公开展示已去除内部链接、成片 ID 和私人信息。</p></div>
+        <div class="outcomes-module outcomes-module--video"><div class="outcomes-module__heading reveal"><span>C / INDEPENDENT VIDEO SAMPLE</span><h3>独立美甲视频缩减样本</h3><p>这是一条独立的美甲视频缩减样本，与 83 号封面案例无关联。</p></div><div class="solo-video__layout"><div class="video-slot solo-video__player reveal" data-video-src="../xiaohongshu/video-edit-example.mp4" data-poster-src="../xiaohongshu/video-edit-example-poster.png" aria-label="独立美甲视频缩减样本"><img src="../xiaohongshu/video-edit-example-poster.png" alt="独立美甲视频缩减样本封面" width="506" height="900" loading="lazy" decoding="async" /></div><div class="solo-video__copy reveal"><span>PLAYBACK / SEPARATE SAMPLE</span><h3>美甲视频缩减</h3><p>展示一条独立美甲视频的缩减结果，保留内容重点、处理节奏并完成输出。</p><ul><li>内容：美甲视频</li><li>性质：独立视频缩减样本</li><li>重点：保留关键操作与结果</li></ul></div></div></div>
       </section>
 
       <section class="qc-case section-shell" id="qc-case" aria-labelledby="qc-case-title">
-        <header class="section-heading reveal"><p class="section-number">05 / QC &amp; PROJECT SUMMARY</p><div><h2 id="qc-case-title">让批量交付保持一致</h2><p>我将分散的检查项整理成可复用的质检规则，并继续人工审片、定位问题和复核。质检 Skill 辅助检查，不替代人工判断。</p></div></header>
-        <div class="qc-case__card reveal"><div class="qc-case__meta"><span>8 VIDEOS / BATCH QC</span><span>ENDING CASE</span></div><blockquote>一次 8 条视频的批量质检中，发现打字动画结束后，画面仍显示搜索结果列表与顶部搜索框。</blockquote><div class="qc-case__steps"><div><span>01</span><b>发现问题</b><p>打字动画结束后，画面仍停留在搜索结果列表和顶部搜索框。</p></div><div><span>02</span><b>明确修改</b><p>保留打字动画，结束后直接展示对应的小红书笔记内容。</p></div><div><span>03</span><b>修改后复核</b><p>人工检查修改后的 Ending、展示内容及批次一致性。</p></div></div></div>
-        <div class="project-summary reveal"><p class="eyebrow">PROJECT SUMMARY</p><p>这个项目让我从首批需求开始，逐步建立起面对批量短视频任务的处理方法：先明确规则，再完成素材、信息与封面的前期交付，最后通过人工复核控制内容和对应关系。后期我也参与流程把控与成片质检，让每一批内容都能准确进入下一阶段。</p></div>
+        <header class="section-heading reveal"><p class="section-number">05 / QC &amp; PROJECT SUMMARY</p><div><h2 id="qc-case-title">让批量交付保持一致</h2><p>我将分散的检查项整理为可复用的质检规则。质检 Skill 用于辅助检查，最终判断由我人工完成。</p></div></header>
+        <div class="qc-case__card reveal"><div class="qc-case__meta"><span>8 VIDEOS / BATCH QC</span><span>ENDING CASE</span></div><blockquote>8 条视频的 Ending 问题，按“发现—修改要求—修改后复核”闭环处理。</blockquote><div class="qc-case__steps"><div><span>01</span><b>发现问题</b><p>打字动画结束后，画面仍停留在搜索结果列表和顶部搜索框。</p></div><div><span>02</span><b>给出修改要求</b><p>保留打字动画，结束后直接展示对应的小红书笔记内容。</p></div><div><span>03</span><b>修改后复核</b><p>人工检查修改后的 Ending、展示内容及批次一致性。</p></div></div><p class="evidence-note">本案例采用文字记录说明，未使用前后画面对比图。</p></div>
+        <div class="project-summary reveal"><figure class="project-summary__media"><figcaption class="eyebrow">PROJECT SUMMARY / WORKFLOW MAP</figcaption><img src="../xiaohongshu/workflow-summary.png" alt="小红书两表协作工作流六步说明" width="2048" height="1456" loading="lazy" decoding="async" /></figure><div class="project-summary__copy"><p>这个项目让我从首批需求开始，逐步建立起面对批量短视频任务的处理方法：先明确规则，再完成素材、信息与封面的前期交付，最后通过人工复核控制内容和对应关系。后期我也参与流程把控与成片质检，让每一批内容都能准确进入下一阶段。</p></div></div>
       </section>
       <footer class="project-footer section-shell"><a href="../../index.html#projects"><small>返回</small><strong>项目列表</strong><span aria-hidden="true">↖</span></a><a href="../../collection/signal-noise.html"><small>next project</small><strong>AI 商业广告短视频</strong><span aria-hidden="true">→</span></a></footer>
     </main>
