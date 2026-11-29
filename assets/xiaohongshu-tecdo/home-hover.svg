@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">小红书 × 钛动海外短视频内容生产工作流封面</title>
+  <desc id="desc">黑色编辑排版风格的项目封面，标注项目批次规模和人工复核工作流。</desc>
+  <rect width="1600" height="1000" fill="#090909"/>
+  <path d="M0 120H1600M0 500H1600M0 880H1600M120 0V1000M800 0V1000M1480 0V1000" stroke="#fcfaf5" stroke-opacity=".15"/>
+  <rect x="120" y="120" width="680" height="380" fill="#f04438"/>
+  <text x="154" y="176" fill="#090909" font-family="Geist,Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="2">CONTENT PRODUCTION SYSTEM</text>
+  <text x="154" y="314" fill="#090909" font-family="Geist,Arial,sans-serif" font-size="112" font-weight="800" letter-spacing="-7">小红书 × 钛动</text>
+  <text x="154" y="418" fill="#090909" font-family="Geist,Arial,sans-serif" font-size="82" font-weight="800" letter-spacing="-5">海外短视频工作流</text>
+  <text x="154" y="472" fill="#090909" font-family="Geist,Arial,sans-serif" font-size="22" font-weight="600">AI VISUAL · SHORT-FORM VIDEO · QUALITY CONTROL</text>
+  <rect x="850" y="120" width="230" height="410" fill="#181818" stroke="#fcfaf5" stroke-opacity=".42"/>
+  <rect x="1100" y="120" width="230" height="410" fill="#181818" stroke="#fcfaf5" stroke-opacity=".42"/>
+  <rect x="1350" y="120" width="130" height="410" fill="#181818" stroke="#fcfaf5" stroke-opacity=".42"/>
+  <text x="875" y="160" fill="#f04438" font-family="Geist,Arial,sans-serif" font-size="17" font-weight="700">01 / SOURCE</text>
+  <text x="1125" y="160" fill="#f04438" font-family="Geist,Arial,sans-serif" font-size="17" font-weight="700">02 / COVER</text>
+  <text x="1375" y="160" fill="#f04438" font-family="Geist,Arial,sans-serif" font-size="17" font-weight="700">03</text>
+  <path d="M880 206H1050M880 238H1028M880 270H1042M880 350H1044M880 382H1014" stroke="#fcfaf5" stroke-opacity=".3" stroke-width="8"/>
+  <rect x="1125" y="205" width="180" height="242" fill="#f04438" fill-opacity=".18" stroke="#f04438"/>
+  <circle cx="1415" cy="322" r="32" fill="#f04438"/>
+  <path d="m1407 304 25 18-25 18Z" fill="#090909"/>
+  <g font-family="Geist,Arial,sans-serif">
+    <text x="120" y="584" fill="#9d9d98" font-size="19" font-weight="700" letter-spacing="2">PROJECT BATCH SIZE / WEEK</text>
+    <text x="120" y="716" fill="#fcfaf5" font-size="154" font-weight="800" letter-spacing="-10">≈70 → 300</text>
+    <text x="120" y="766" fill="#9d9d98" font-size="22">项目批次规模，并非个人独立制作数量</text>
+    <text x="850" y="584" fill="#9d9d98" font-size="19" font-weight="700" letter-spacing="2">MATERIAL PREP CAPACITY / DAY</text>
+    <text x="850" y="716" fill="#fcfaf5" font-size="154" font-weight="800" letter-spacing="-10">≈100</text>
+    <text x="850" y="766" fill="#9d9d98" font-size="22">AI-assisted processing · Human review</text>
+    <text x="120" y="930" fill="#fcfaf5" font-size="22" font-weight="700">规则整理 → 批量处理 → 人工复核 → 质检交付</text>
+    <text x="1480" y="930" fill="#f04438" font-size="22" font-weight="700" text-anchor="end">WORKFLOW / 01</text>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+.mg-section-heading h2{font-size:clamp(36px,5vw,74px);line-height:1}
+.mg-section-heading__chinese{font-size:16px;margin-top:20px}
+@media(max-width:760px){.mg-section-heading h2{font-size:39px}.mg-section-heading__chinese{font-size:16px;margin-top:18px}}
+.mg-character-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:14px}
+.mg-character-grid__secondary{display:contents}
+.mg-narrative--center{max-width:960px;gap:24px;margin-bottom:110px}
+.mg-narrative--center figure{width:min(58%,580px)}
+@media(max-width:760px){.mg-narrative--center figure{width:100%}}
+
+/* Tighten the two transitions around the visual narrative. */
+.mg-archive-page .mg-sensory { padding-bottom:80px; }
+.mg-archive-page .mg-sensory + .mg-narratives { padding-top:80px; padding-bottom:100px; }
+.mg-archive-page .mg-narratives > .mg-narrative:last-child { margin-bottom:20px; }
+@media (max-width:760px) {
+  .mg-archive-page .mg-sensory { padding-bottom:48px; }
+  .mg-archive-page .mg-sensory + .mg-narratives { padding-top:48px; padding-bottom:64px; }
+}

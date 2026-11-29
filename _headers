@@ -1,0 +1,8 @@
+/assets/optimized/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/media-manifest.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/media-performance.js
+  Cache-Control: public, max-age=0, must-revalidate

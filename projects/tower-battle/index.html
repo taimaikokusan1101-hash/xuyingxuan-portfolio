@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#bfeefa">
+  <meta name="description" content="TOWER BATTLE：徐英轩的Vibe Coding互动游戏案例。试玩红蓝塔楼对决，了解AI游戏视觉、玩法与交互实现，以及动作、爆炸和声音的迭代。">
+  <title>TOWER BATTLE｜Vibe Coding 互动游戏 — 徐英轩</title>
+  <link rel="preload" href="./fonts/tower-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./project.css?v=20261128-type2">
+</head>
+<body>
+<a class="skip-link" href="#play">跳到游戏试玩</a>
+<header class="site-nav"><a class="wordmark" href="../../index.html">徐英轩</a><nav aria-label="项目导航"><a href="#play">试玩</a><a href="#overview">创作过程</a><a href="../../index.html#projects">返回所有项目 </a></nav></header>
+<main>
+  <section class="hero" aria-labelledby="project-title">
+    <div class="hero-scenery" aria-hidden="true"></div>
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="chapter-number">01</span><span class="chapter-label"><span class="sr-only"> / </span>ENTER THE BATTLE</span></p>
+      <h1 id="project-title"><span class="sr-only">TOWER BATTLE</span><img src="./game/assets/ui/title-logo.png" alt="" width="1319" height="676" fetchpriority="high"></h1>
+      <p class="hero-type">Vibe Coding 互动游戏</p>
+      <p class="hero-lead"><span class="hero-setup">一场由瞄准、发射与攻防构成的</span><strong class="hero-payoff"><span class="team-red">红</span><span class="team-blue">蓝</span>塔楼对决</strong></p>
+      <p class="hero-meta">AI 游戏视觉 / 交互实现 / 动态反馈迭代</p>
+      <div class="hero-actions"><a class="button button--yellow" href="#play">开始试玩</a><a class="button button--light" href="#overview">了解创作过程</a></div>
+    </div>
+    <svg class="battle-trails" viewBox="0 0 1200 340" preserveAspectRatio="none" aria-hidden="true"><path class="trail trail--blue" d="M160 290 Q340 25 690 140"/><path class="trail trail--red" d="M1040 290 Q830 40 510 170"/></svg>
+    <div class="hero-tower hero-tower--blue" aria-hidden="true"><img class="tower-body" src="./game/assets/towers/blue-tower.webp" alt="" width="1024" height="1350"><img class="tower-barrel" src="./game/assets/towers/blue-cannon-barrel.webp" alt=""></div>
+    <div class="hero-tower hero-tower--red" aria-hidden="true"><img class="tower-body" src="./game/assets/towers/red-tower.webp" alt="" width="1024" height="1350"><img class="tower-barrel" src="./game/assets/towers/red-cannon-barrel.webp" alt=""></div>
+    <img class="hero-soldier hero-soldier--blue" src="./game/assets/soldiers/blue-soldier-flight.png" alt="" aria-hidden="true" width="300" height="524">
+    <img class="hero-soldier hero-soldier--red" src="./game/assets/soldiers/red-soldier-flight.png" alt="" aria-hidden="true" width="300" height="524">
+    <div class="hero-bottom"><span>游戏视觉 · 玩法与交互实现 · 迭代修改</span><button class="motion-toggle" type="button" aria-pressed="false">暂停动效</button><span>DRAG. LAUNCH. BATTLE.</span></div>
+  </section>
+
+  <section class="play-section section" id="play" aria-labelledby="play-title">
+    <div class="section-heading"><div><p class="eyebrow"><span class="chapter-number">02</span><span class="chapter-label"><span class="sr-only"> / </span>PLAY FIRST</span></p><h2 id="play-title">进入战场</h2></div><p>先玩，再看设计。拖动蓝色炮台，开始这一局。</p></div>
+    <div class="play-layout">
+      <div class="game-unit">
+        <div class="game-frame">
+          <iframe id="tower-game" title="TOWER BATTLE 可互动竖屏游戏" data-src="./game/index.html" loading="lazy" allow="fullscreen" referrerpolicy="same-origin"></iframe>
+          <div class="game-loader" id="game-loader"><img src="./game/assets/ui/title-logo.png" alt="TOWER BATTLE" width="1319" height="676" loading="lazy"><p>准备好进入红蓝对决了吗？</p><button class="button button--yellow" type="button" id="load-game">加载试玩</button></div>
+        </div>
+        <a class="game-external" href="./game/index.html" target="_blank" rel="noopener">在新页面打开游戏 </a>
+      </div>
+      <div class="play-side play-side--guide">
+        <p class="small-label">YOUR MOVE</p>
+        <ol class="play-guide"><li><span>01</span><p>拖动瞄准</p></li><li><span>02</span><p>发射士兵，穿过增益门</p></li><li><span>03</span><p>击破对方塔楼</p></li></ol>
+        <div class="sound-status"><span class="sound-status__label">试玩声音 · 默认关闭</span><p>点击游戏内的声音按钮，开启角色<span class="keep-word">台词</span>与音效。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="overview-section section" id="overview" aria-labelledby="overview-title">
+    <div class="section-heading"><div><p class="eyebrow"><span class="chapter-number">03</span><span class="chapter-label"><span class="sr-only"> / </span>FROM VISUAL TO PLAY</span></p><h2 id="overview-title">我完成了什么</h2></div><p class="overview-intro">前期寻找参考，通过 AI 生成士兵、塔楼及场景等游戏视觉素材，将它们整合为一款可直接游玩的竖屏 H5 游戏，并持续调整角色动作、爆炸反馈和声音表现，完成从视觉到交互体验的整体实现。</p></div>
+    <div class="roles">
+      <article><span>ART DIRECTION</span><h3>视觉创作</h3><p>AI 生成并统一士兵、塔楼与场景<span class="keep-word">素材。</span></p></article>
+      <article><span>GAME INTERACTION</span><h3>游戏实现</h3><p>完成瞄准、发射、增益、攻防及胜负反馈的交互流程。</p></article>
+      <article><span>PLAY & REFINE</span><h3>体验迭代</h3><p>根据实际游玩效果调整动作、特效和角色声音。</p></article>
+    </div>
+  </section>
+
+  <section class="mechanics-section section" id="mechanics" aria-labelledby="mechanics-title">
+    <div class="section-heading"><div><p class="eyebrow"><span class="chapter-number">04</span><span class="chapter-label"><span class="sr-only"> / </span>ONE ATTACK, FIVE MOMENTS</span></p><h2 id="mechanics-title">一次进攻，如何发生？</h2></div><p>从手指的一个方向，到塔楼的一次受击。</p></div>
+    <div class="mechanics-grid">
+      <figure><button class="image-zoom" type="button" aria-label="放大瞄准与发射画面"><img src="./media/mechanic-aim.png" alt="实际试玩中拖动蓝炮瞄准" width="480" height="853" loading="lazy"></button><figcaption><span class="mechanic-step"><span class="step-number">01</span><span class="step-label"><span class="sr-only"> / </span>AIM</span></span><h3>瞄准与发射</h3><p>拖动改变方向，松手让士兵出发。</p></figcaption></figure>
+      <figure><video controls playsinline muted loop preload="none" poster="./media/mechanic-flight.png" width="480" height="853" data-src="./media/flight-current.mp4" aria-label="士兵翻滚飞行的实际动作短片"></video><figcaption><span class="mechanic-step"><span class="step-number">02</span><span class="step-label"><span class="sr-only"> / </span>FLY</span></span><h3>士兵翻滚飞行</h3><p>跟随翻滚的角色，看清发射后的运动。</p></figcaption></figure>
+      <figure><button class="image-zoom" type="button" aria-label="放大增益门画面"><img src="./media/mechanic-gate.png" alt="实际试玩中士兵通过乘三增益门" width="480" height="853" loading="lazy"></button><figcaption><span class="mechanic-step"><span class="step-number">03</span><span class="step-label"><span class="sr-only"> / </span>MULTIPLY</span></span><h3>经过增益门</h3><p>穿过 ×3 增益门，让一次发射形成更多进攻。</p></figcaption></figure>
+      <figure><button class="image-zoom" type="button" aria-label="放大塔楼受击画面"><img src="./media/mechanic-impact.png" alt="实际试玩中的红塔受击与爆炸反馈" width="480" height="853" loading="lazy"></button><figcaption><span class="mechanic-step"><span class="step-number">04</span><span class="step-label"><span class="sr-only"> / </span>IMPACT</span></span><h3>攻击塔楼</h3><p>命中后，用爆炸与血量变化回应<span class="keep-word">这次进攻。</span></p></figcaption></figure>
+      <figure><button class="image-zoom" type="button" aria-label="放大胜利反馈画面"><img src="./media/mechanic-victory.png" alt="实际试玩结束时的胜利反馈" width="480" height="853" loading="lazy"></button><figcaption><span class="mechanic-step"><span class="step-number">05</span><span class="step-label"><span class="sr-only"> / </span>VICTORY</span></span><h3>受击与胜利反馈</h3><p>塔楼攻防推进到明确的胜负结果。</p></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="visuals-section section" id="visuals" aria-labelledby="visuals-title">
+    <div class="section-heading"><div><p class="eyebrow"><span class="chapter-number">05</span><span class="chapter-label"><span class="sr-only"> / </span>THE SAME PLAYFUL WORLD</span></p><h2 id="visuals-title">建立同一个世界</h2></div><p>天空与湖水给出轻快的基调，红蓝阵营让攻防关系一眼可见。</p></div>
+    <article class="visual-scene">
+      <figure><img src="./game/assets/scenes/scene-background.jpg" alt="游戏使用的天空湖面场景素材" width="720" height="1280" loading="lazy"></figure>
+      <div class="visual-scene__copy"><span class="small-label">SCENE & ATMOSPHERE</span><h3>让对决发生在明亮的湖面上</h3><p>天空蓝、湖水青与柔和植被构成游戏环境。场景提供氛围，塔楼、士兵与 UI 保持清晰的阅读位置。</p><figure class="in-game-view"><button class="image-zoom" type="button" aria-label="放大游戏最终画面"><img src="./media/game-overview.png" alt="场景、红蓝塔楼与游戏UI整合后的实际试玩画面" width="480" height="853" loading="lazy"></button></figure></div>
+    </article>
+    <div class="motion-strip"><img src="./game/assets/soldiers/blue-soldier-flight.png" alt="士兵飞行姿态素材" width="300" height="524" loading="lazy"><div><span class="small-label">ACTION & RESPONSE</span><h3>士兵进入运动，反馈才真正成立</h3><p>士兵姿态、炮管方向与塔楼受击，共同组成一次可感知的攻击。</p></div><a class="text-link" href="#iterations">看三次关键迭代 </a></div>
+  </section>
+
+  <section class="iterations-section section" id="iterations" aria-labelledby="iterations-title">
+    <div class="section-heading"><div><p class="eyebrow"><span class="chapter-number">06</span><span class="chapter-label"><span class="sr-only"> / </span>PLAY, NOTICE, REFINE</span></p><h2 id="iterations-title">从能玩，到有表现力</h2></div><p>三次关键迭代：让运动更鲜明，让命中有回应，让角色有声音。</p></div>
+    <article class="iteration iteration--flight iteration--compare">
+      <div class="iteration-title"><span>A</span><div><p class="small-label">SOLDIER FLIGHT</p><h3>斜侧飞行 → 翻滚飞行</h3><p>调整发射后的动作，让飞行过程更鲜明。</p></div></div>
+      <div class="iteration-comparison">
+        <div class="comparison-final"><video controls playsinline muted loop preload="none" poster="./media/flight-initial-poster.jpg" width="720" height="1280" data-src="./media/flight-initial.mp4" aria-label="初版蓝方士兵从发射到命中的完整飞行过程"></video><p class="media-label media-label--before">初版｜斜侧飞行</p></div>
+        <div class="comparison-final"><video controls playsinline muted loop preload="none" poster="./media/mechanic-flight.png" width="480" height="853" data-src="./media/flight-current.mp4" aria-label="当前游戏的翻滚飞行实际录屏"></video><p class="media-label media-label--after">修改后｜翻滚飞行</p></div>
+      </div>
+    </article>
+    <article class="iteration iteration--impact iteration--compare">
+      <div class="iteration-title"><span>B</span><div><p class="small-label">IMPACT FEEDBACK</p><h3>贴纸式爆炸 → 火花式爆炸</h3><p>向模拟真实火花的效果调整，突出塔楼受击时的视觉反馈。</p></div></div>
+      <div class="iteration-comparison">
+        <div class="comparison-final"><video controls playsinline muted loop preload="none" poster="./media/impact-initial-poster.jpg" width="720" height="1280" data-src="./media/impact-initial.mp4" aria-label="初版蓝方士兵命中红方建筑的贴纸式爆炸效果"></video><p class="media-label media-label--before">初版｜贴纸爆炸</p></div>
+        <div class="comparison-final"><video controls playsinline preload="none" poster="./media/explosion-revision-poster.jpg" data-src="./media/explosion-revision.mp4" aria-label="交接包中的爆炸修改游戏录屏"></video><p class="media-label media-label--after">修改后｜火花命中</p></div>
+      </div>
+    </article>
+    <article class="iteration iteration--voice">
+      <div class="iteration-title"><span>C</span><div><p class="small-label">CHARACTER VOICE</p><h3>让角色在飞行中发声</h3><p>后期加入 AI 生成的角色语音音效，让发射与攻击带上角色性格。</p></div></div>
+      <div class="voice-generation">
+        <figure class="voice-sample voice-sample--blue">
+          <figcaption><h4>蓝方角色声音生成</h4></figcaption>
+          <video controls playsinline preload="none" poster="./media/voice-blue-generation-poster.jpg" width="496" height="864" data-src="./media/voice-blue-generation.mp4" data-play-label="播放声音" aria-label="蓝方角色声音生成原片，点击播放收听"></video>
+        </figure>
+        <figure class="voice-sample voice-sample--red">
+          <figcaption><h4>红方角色声音生成</h4></figcaption>
+          <video controls playsinline preload="none" poster="./media/voice-red-generation-poster.jpg" width="496" height="864" data-src="./media/voice-red-generation.mp4" data-play-label="播放声音" aria-label="红方角色声音生成原片，点击播放收听"></video>
+        </figure>
+      </div>
+      <div class="voice-layout"><div class="voice-copy"><p class="small-label">听觉迭代</p><p>从动作反馈延伸到角色声音，台词与游戏音效一起进入实际游玩。</p><div class="sound-status sound-status--video"><span class="sound-status__label">点击「有声播放」收听</span><p>角色台词与攻防音效随录屏播放。</p></div><a class="button button--yellow" href="#play">进入试玩</a></div><div class="comparison-final"><video controls playsinline preload="none" poster="./media/voice-gameplay-poster.jpg" data-src="./media/voice-gameplay-h264.mp4" data-play-label="有声播放" aria-label="包含角色语音与游戏音效的实际试玩录屏"></video><p class="media-label media-label--after">实机试玩｜角色语音与音效</p></div></div>
+    </article>
+  </section>
+
+  <section class="final-section section" id="result" aria-labelledby="result-title">
+    <p class="eyebrow"><span class="chapter-number">07</span><span class="chapter-label"><span class="sr-only"> / </span>THE COMPLETE EXPERIENCE</span></p><h2 id="result-title">下一次进攻，交给你</h2>
+    <div class="final-actions"><a class="button button--yellow" href="#play">再玩一次</a><a class="text-link" href="../../index.html#projects"> 返回所有项目</a></div>
+  </section>
+</main>
+<footer class="site-footer"><span>TOWER BATTLE · Vibe Coding 互动游戏</span><a href="mailto:taimaikokusan1101@gmail.com">taimaikokusan1101@gmail.com </a></footer>
+<dialog class="zoom-dialog"><button type="button" aria-label="关闭放大图片">关闭 ×</button><img alt=""></dialog>
+<script src="./project.js?v=20261128-type2"></script>
+</body>
+</html>

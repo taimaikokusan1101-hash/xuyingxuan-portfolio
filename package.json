@@ -1,0 +1,7 @@
+{
+  "name": "xuyingxuan-portfolio",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-static.js"
+  }
+}

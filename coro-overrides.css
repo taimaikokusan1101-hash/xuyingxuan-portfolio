@@ -1,0 +1,22 @@
+/* Enlarged archive entry on the CORO packaging overview. */
+.coro-project__intro a {
+  border-bottom-width: 2px;
+  font-size: clamp(18px, 1.65vw, 26px);
+  gap: clamp(54px, 6vw, 96px);
+  margin-top: 62px;
+  padding-bottom: 17px;
+}
+
+.coro-project__intro a span {
+  font-size: clamp(30px, 3vw, 44px);
+  line-height: .65;
+}
+
+@media (max-width: 760px) {
+  .coro-project__intro a {
+    font-size: 18px;
+    gap: 32px;
+    margin-top: 42px;
+    padding-bottom: 14px;
+  }
+}

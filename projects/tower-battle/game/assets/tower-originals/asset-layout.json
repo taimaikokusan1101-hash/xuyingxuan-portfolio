@@ -1,0 +1,40 @@
+{
+  "blue": {
+    "source": "蓝色结合.png",
+    "atlasSize": [
+      1024,
+      1376
+    ],
+    "logicalSize": [
+      512,
+      688
+    ],
+    "barrelLogicalSize": [
+      126,
+      63
+    ],
+    "pivot": [
+      105,
+      400
+    ]
+  },
+  "red": {
+    "source": "红色结合.png",
+    "atlasSize": [
+      1024,
+      1376
+    ],
+    "logicalSize": [
+      512,
+      688
+    ],
+    "barrelLogicalSize": [
+      126,
+      63
+    ],
+    "pivot": [
+      105,
+      400
+    ]
+  }
+}

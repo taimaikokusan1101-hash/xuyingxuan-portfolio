@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">城堡游戏项目占位封面</title>
+  <desc id="desc">案例详情整理中的编辑排版占位图。</desc>
+  <rect width="1600" height="1000" fill="#17120d"/>
+  <path d="M0 140H1600M0 500H1600M0 860H1600M140 0V1000M800 0V1000M1460 0V1000" stroke="#fcfaf5" stroke-opacity=".14"/>
+  <path d="M980 760V390h110V250h120v140h150V280h120v480ZM930 760h600" fill="none" stroke="#ff855f" stroke-width="28"/>
+  <path d="m1090 250 60-80 60 80M1360 280l60-80 60 80" fill="none" stroke="#ff855f" stroke-width="22"/>
+  <g font-family="Geist,Arial,sans-serif">
+    <text x="140" y="210" fill="#ff855f" font-size="24" font-weight="700" letter-spacing="3">INTERACTIVE EXPERIENCE / 03</text>
+    <text x="140" y="440" fill="#fcfaf5" font-size="158" font-weight="800" letter-spacing="-10">城堡游戏</text>
+    <text x="140" y="770" fill="#9d9d98" font-size="25">CASTLE GAME · INTERACTIVE VISUAL</text>
+    <text x="140" y="820" fill="#d1b15b" font-size="20" font-weight="700">CASE STUDY IN PREPARATION</text>
+  </g>
+</svg>

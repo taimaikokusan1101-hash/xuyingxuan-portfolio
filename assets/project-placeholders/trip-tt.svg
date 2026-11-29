@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">携程 Trip TT 项目占位封面</title>
+  <desc id="desc">案例详情整理中的编辑排版占位图。</desc>
+  <rect width="1600" height="1000" fill="#071a2c"/>
+  <path d="M0 140H1600M0 500H1600M0 860H1600M140 0V1000M800 0V1000M1460 0V1000" stroke="#fcfaf5" stroke-opacity=".16"/>
+  <path d="M920 690c190-350 390-350 570 0M990 580h430M1070 465h270" fill="none" stroke="#48b8ff" stroke-width="24"/>
+  <circle cx="1205" cy="365" r="64" fill="#ffd95f"/>
+  <g font-family="Geist,Arial,sans-serif">
+    <text x="140" y="210" fill="#48b8ff" font-size="24" font-weight="700" letter-spacing="3">COMMERCIAL CONTENT / 04</text>
+    <text x="140" y="405" fill="#fcfaf5" font-size="126" font-weight="800" letter-spacing="-8">携程</text>
+    <text x="140" y="520" fill="#fcfaf5" font-size="126" font-weight="800" letter-spacing="-8">TRIP TT 项目</text>
+    <text x="140" y="770" fill="#9d9d98" font-size="25">TRAVEL CONTENT · SHORT-FORM WORKFLOW</text>
+    <text x="140" y="820" fill="#d1b15b" font-size="20" font-weight="700">CASE STUDY IN PREPARATION</text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+# Generated build and local deployment state
+/dist/
+/.netlify/
+/node_modules/
+
+# Handoff material, caches, previews, and generated outputs
+/work/
+/output/
+/outputs/
+/.playwright-cli/
+/.cache/
+/.npm/
+/.pnpm-store/
+/npm-cache/
+/coverage/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Backups and temporary files
+*.bak
+*.backup
+*.orig
+*.tmp

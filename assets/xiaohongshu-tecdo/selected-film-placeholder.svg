@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1600" role="img" aria-labelledby="title desc">
+  <title id="title">精选成片待替换占位海报</title>
+  <desc id="desc">用于项目页首屏的竖版视频占位海报，清楚标注需要替换真实成片。</desc>
+  <rect width="900" height="1600" fill="#151515"/>
+  <path d="M0 160H900M0 800H900M0 1440H900M120 0V1600M450 0V1600M780 0V1600" stroke="#fcfaf5" stroke-opacity=".11"/>
+  <rect x="60" y="60" width="780" height="1480" fill="none" stroke="#fcfaf5" stroke-opacity=".28"/>
+  <rect x="60" y="60" width="780" height="190" fill="#f04438"/>
+  <g font-family="Geist,Arial,sans-serif">
+    <text x="100" y="124" fill="#090909" font-size="28" font-weight="700" letter-spacing="3">SELECTED FILM / 9:16</text>
+    <text x="100" y="207" fill="#090909" font-size="60" font-weight="800" letter-spacing="-3">待替换真实成片</text>
+    <text x="100" y="596" fill="#fcfaf5" font-size="126" font-weight="800" letter-spacing="-8">CONTENT</text>
+    <text x="100" y="710" fill="#fcfaf5" font-size="126" font-weight="800" letter-spacing="-8">WORKFLOW</text>
+    <text x="100" y="786" fill="#9d9d98" font-size="26">小红书 × 钛动</text>
+    <text x="100" y="1350" fill="#9d9d98" font-size="24">MUTED PREVIEW · ON-DEMAND LOAD</text>
+    <text x="100" y="1394" fill="#9d9d98" font-size="24">REPLACE WITH VERIFIED PROJECT MEDIA</text>
+  </g>
+  <circle cx="450" cy="1035" r="92" fill="#f04438"/>
+  <path d="m426 982 78 53-78 53Z" fill="#090909"/>
+</svg>

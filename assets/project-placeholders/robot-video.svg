@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">钛动机器人视频项目占位封面</title>
+  <desc id="desc">案例详情整理中的编辑排版占位图。</desc>
+  <rect width="1600" height="1000" fill="#090909"/>
+  <path d="M0 140H1600M0 500H1600M0 860H1600M140 0V1000M800 0V1000M1460 0V1000" stroke="#fcfaf5" stroke-opacity=".15"/>
+  <circle cx="1240" cy="500" r="250" fill="none" stroke="#4bb8ff" stroke-width="32"/>
+  <circle cx="1240" cy="500" r="84" fill="#4bb8ff"/>
+  <path d="M990 500H540M1240 250V120M1240 750V880M1490 500H1600" stroke="#4bb8ff" stroke-width="18"/>
+  <g font-family="Geist,Arial,sans-serif">
+    <text x="140" y="210" fill="#4bb8ff" font-size="24" font-weight="700" letter-spacing="3">MOVING IMAGE / 03</text>
+    <text x="140" y="410" fill="#fcfaf5" font-size="122" font-weight="800" letter-spacing="-8">钛动机器人</text>
+    <text x="140" y="520" fill="#fcfaf5" font-size="122" font-weight="800" letter-spacing="-8">视频</text>
+    <text x="140" y="770" fill="#9d9d98" font-size="25">ROBOT VIDEO · MOVING IMAGE</text>
+    <text x="140" y="820" fill="#d1b15b" font-size="20" font-weight="700">CASE STUDY IN PREPARATION</text>
+  </g>
+</svg>
