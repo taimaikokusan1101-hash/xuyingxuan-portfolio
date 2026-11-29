@@ -54,10 +54,10 @@
           <p class="sn-performance__intro sn-reveal">短视频发布后获得了较好的自然传播效果，在曝光、观看和互动方面均取得了明显反馈。</p>
           <div class="sn-performance__grid">
             <div class="sn-metrics sn-reveal">
-              <div><strong>133,532</strong><span>IMPRESSIONS</span></div>
-              <div><strong>26,901</strong><span>VIEWS</span></div>
-              <div><strong>336</strong><span>LIKES</span></div>
-              <p>该作品在个人账号发布后获得了较高曝光，并通过短视频平台的自然推荐实现了较好的传播效果。观众反馈主要集中在人物设定、画面风格和故事反差上。</p>
+              <div><strong>195,104</strong><span>IMPRESSIONS</span></div>
+              <div><strong>36,932</strong><span>VIEWS</span></div>
+              <div><strong>469</strong><span>LIKES</span></div>
+              <p>该作品在个人账号发布后获得了较高曝光，并通过短视频平台的自然推荐实现了较好的传播效果。观众反馈主要集中在人物设定、画面风格和故事反差上。数据截至 2026-11-29。</p>
               <p class="sn-en">Published through a personal social media account, the film achieved strong organic reach. Audience responses mainly focused on the character design, visual style, and narrative contrast.</p>
             </div>
             <div class="sn-evidence sn-reveal">
@@ -65,7 +65,7 @@
               <figure class="sn-evidence__post"><div><img data-src="${asset("aodesai-post-data.png")}" alt="短视频发布记录截图" loading="lazy" decoding="async"></div><figcaption>POST RECORD / ENGAGEMENT SNAPSHOT</figcaption></figure>
             </div>
           </div>
-          <div class="sn-detail-strip sn-reveal"><div><span>AVERAGE WATCH TIME</span><b>15.7s</b></div><div><span>COMPLETION RATE</span><b>25.7%</b></div><div><span>COMMENTS</span><b>27</b></div><div><span>SAVES</span><b>28</b></div><div><span>SHARES</span><b>449</b></div></div>
+          <div class="sn-detail-strip sn-reveal"><div><span>COVER CTR</span><b>15.1%</b></div><div><span>AVERAGE WATCH TIME</span><b>4.1s</b></div><div><span>COMPLETION RATE</span><b>26.2%</b></div><div><span>2-SECOND EXIT</span><b>21.4%</b></div><div><span>FOLLOWERS</span><b>18</b></div><div><span>COMMENTS</span><b>33</b></div><div><span>SAVES</span><b>39</b></div><div><span>SHARES</span><b>598</b></div></div>
         </section>
 
         <footer class="sn-result sn-reveal"><div><p>RESULT</p></div><div><p>通过前期人物设定、镜头规划和后期剪辑，AI生成素材被进一步组织为完整的短视频叙事。作品不仅完成了视觉表达，也获得了真实的传播反馈。</p><p class="sn-en">Through character development, shot planning, and post-production editing, the AI-generated materials were shaped into a complete short-form visual narrative with measurable audience response.</p><ul><li>AI CHARACTER DESIGN</li><li>VISUAL STORYTELLING</li><li>POST-PRODUCTION</li><li>PERFORMANCE FEEDBACK</li></ul></div></footer>
