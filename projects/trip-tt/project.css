@@ -166,8 +166,10 @@ body.trip-page {
 .trip-proof-grid--timeline figure:first-child img { max-height: 720px; }
 .trip-proof-grid--timeline figure:last-child img { max-height: 420px; }
 .trip-section--qc { color: var(--trip-ink); background: var(--trip-sky); }
-.trip-qc-filmstrip { margin-top: 38px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.trip-qc-filmstrip { margin-top: 38px; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(260px, .7fr); align-items: start; gap: 24px; }
 .trip-qc-frame { min-width: 0; padding: 26px; border-radius: 14px; background: var(--trip-white); }
+.trip-qc-frame:last-child .trip-image-trigger { width: fit-content; max-width: 100%; margin-inline: auto; }
+.trip-qc-frame:last-child .trip-image-button img { width: auto; height: auto; max-height: 440px; margin-inline: auto; }
 .trip-qc-index { color: var(--trip-blue); font-size: 10px; font-weight: 800; letter-spacing: .14em; }
 .trip-qc-frame h3 { margin: 8px 0 16px; color: var(--trip-ink); font-size: 22px; line-height: 1.3; }
 
@@ -237,6 +239,7 @@ body.trip-page {
   .trip-iteration-card { width: min(100%, 240px); margin-inline: auto; }
   .trip-iteration-card .trip-player { height: 426px; }
   .trip-qc-frame { padding: 20px; }
+  .trip-section--qc .trip-section__head h2 { font-size: clamp(28px, 8vw, 36px); }
   .trip-footer .trip-shell { align-items: flex-start; flex-direction: column; }
 }
 
