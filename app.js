@@ -15,7 +15,7 @@ const categories = [
     chinese: "商业视频与创作流程",
     projects: [
       { title: "小红书 × 钛动｜海外短视频内容工作流", direction: "REDNOTE × TEC-DO · Short-form Content Workflow", type: "素材筛选 · AI辅助制作 · 内容质检", href: "./projects/xiaohongshu-tecdo/index.html", image: "./assets/xiaohongshu-tecdo/home-hover-new.webp" },
-      { title: "携程 Trip TT｜剧情类商业短视频", direction: "TRIP TT · Narrative Commercial Shorts", type: "甲方脚本转化 · AI影像制作 · 广告情节融合", date: "2026", href: "./projects/trip-tt/index.html", image: "./assets/trip-tt/cover-3.webp" }
+      { title: "携程 Trip TT｜剧情类商业短视频", direction: "TRIP TT · Narrative Commercial Shorts", type: "甲方脚本转化 · AI影像制作 · 广告情节融合", date: "2026", href: "./projects/trip-tt/index.html", image: "./assets/trip-tt/home-hover.webp" }
     ]
   },
   {
