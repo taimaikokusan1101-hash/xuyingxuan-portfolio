@@ -101,8 +101,6 @@
   };
   videos.forEach(video => {
     addPlayButton(video);
-    video.addEventListener('pointerdown', () => prepareVideo(video), {once:true});
-    video.addEventListener('focus', () => prepareVideo(video), {once:true});
     video.addEventListener('play', () => {
       sendVisibility(false);
       videos.filter(other => other !== video).forEach(other => other.pause());
@@ -110,8 +108,7 @@
   });
   if ('IntersectionObserver' in window) {
     const mediaObserver = new IntersectionObserver(entries => entries.forEach(entry => {
-      if (entry.isIntersecting) prepareVideo(entry.target);
-      else entry.target.pause();
+      if (!entry.isIntersecting) entry.target.pause();
     }), {rootMargin:'160px'});
     videos.forEach(video => mediaObserver.observe(video));
   }

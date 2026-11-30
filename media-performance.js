@@ -4,12 +4,8 @@
   const manifest = window.__PORTFOLIO_MEDIA__ || { images: {}, videos: {} };
   const imageMap = manifest.images || {};
   const videoMap = manifest.videos || {};
-  const previewCache = new Map();
   const imageObserver = "IntersectionObserver" in window
     ? new IntersectionObserver(onImageIntersection, { rootMargin: "240px 0px", threshold: 0.01 })
-    : null;
-  const videoObserver = "IntersectionObserver" in window
-    ? new IntersectionObserver(onVideoIntersection, { rootMargin: "120px 0px", threshold: 0.01 })
     : null;
 
   function pathnameFor(value) {
@@ -26,25 +22,6 @@
     return map[pathnameFor(value)] || map[value] || null;
   }
 
-  function smallestImage(entry) {
-    if (!entry) return "";
-    if (entry.preview) return entry.preview;
-    if (Array.isArray(entry.variants) && entry.variants.length) {
-      return entry.variants.slice().sort((a, b) => (a.width || 0) - (b.width || 0))[0].src || "";
-    }
-    const first = String(entry.srcset || "").split(",")[0].trim();
-    return first ? first.split(/\s+/)[0] : "";
-  }
-
-  function largestImage(entry) {
-    if (!entry) return "";
-    if (Array.isArray(entry.variants) && entry.variants.length) {
-      return entry.variants.slice().sort((a, b) => (b.width || 0) - (a.width || 0))[0].src || "";
-    }
-    const candidates = String(entry.srcset || "").split(",").map(function (item) { return item.trim(); }).filter(Boolean);
-    return candidates.length ? candidates[candidates.length - 1].split(/\s+/)[0] : (entry.src || "");
-  }
-
   function applyImageMetadata(img, entry) {
     if (entry && entry.width && !img.hasAttribute("width")) img.width = entry.width;
     if (entry && entry.height && !img.hasAttribute("height")) img.height = entry.height;
@@ -52,45 +29,23 @@
     const srcset = (entry && entry.srcset) || img.dataset.srcset;
     if (!img.hasAttribute("sizes") && srcset) {
       const renderedWidth = Math.ceil(img.getBoundingClientRect().width || (img.parentElement && img.parentElement.getBoundingClientRect().width) || 0);
-      img.sizes = sizes || (renderedWidth ? renderedWidth + "px" : "100vw");
+      img.sizes = img.dataset.sizes || (renderedWidth ? renderedWidth + "px" : sizes || "100vw");
     }
     if (srcset && !img.hasAttribute("srcset")) img.srcset = srcset;
   }
 
-  function preloadPreview(img) {
-    const original = img && img.dataset.src;
-    const entry = entryFor(imageMap, original);
-    const preview = smallestImage(entry);
-    if (!preview || previewCache.has(preview)) return;
-    const preload = new Image();
-    previewCache.set(preview, preload);
-    preload.decoding = "async";
-    preload.src = preview;
-  }
-
-  function hydrateImage(img, previewFirst) {
+  function hydrateImage(img) {
     if (!img || img.dataset.mediaLoaded === "true") return;
     const original = img.dataset.src;
     if (!original) return;
     const entry = entryFor(imageMap, original);
     const finalSrc = entry && entry.src ? entry.src : original;
-    if (!img.dataset.original) img.dataset.original = largestImage(entry) || original;
+    if (!img.dataset.original) img.dataset.original = original;
     img.decoding = "async";
     img.dataset.mediaLoaded = "true";
 
-    const preview = previewFirst ? smallestImage(entry) : "";
-    if (preview && preview !== finalSrc) {
-      if (entry && entry.width && !img.hasAttribute("width")) img.width = entry.width;
-      if (entry && entry.height && !img.hasAttribute("height")) img.height = entry.height;
-      img.src = preview;
-      requestAnimationFrame(function () {
-        applyImageMetadata(img, entry);
-        img.src = finalSrc;
-      });
-    } else {
-      applyImageMetadata(img, entry);
-      img.src = finalSrc;
-    }
+    applyImageMetadata(img, entry);
+    img.src = finalSrc;
   }
 
   function onImageIntersection(entries) {
@@ -143,14 +98,6 @@
     video.load();
   }
 
-  function onVideoIntersection(entries) {
-    entries.forEach(function (entry) {
-      if (!entry.isIntersecting) return;
-      hydrateVideo(entry.target);
-      videoObserver.unobserve(entry.target);
-    });
-  }
-
   function addVideoPlayButton(video) {
     if (video.dataset.playControl === "true") return;
     video.dataset.playControl = "true";
@@ -192,6 +139,8 @@
       const paused = video.paused;
       const muted = video.muted;
       video.dataset.mediaQuality = video.dataset.mediaQuality === "low" ? "high" : "low";
+      update();
+      if (video.dataset.mediaLoaded !== "true") return;
       video.dataset.mediaLoaded = "false";
       video.addEventListener("loadedmetadata", function restore() {
         video.removeEventListener("loadedmetadata", restore);
@@ -213,10 +162,6 @@
       const load = function () { hydrateImage(img, true); };
       row.addEventListener("pointerenter", load, { once: true, passive: true });
       row.addEventListener("focusin", load, { once: true });
-      if (matchMedia("(min-width: 810px)").matches) {
-        const idle = window.requestIdleCallback || function (callback) { return setTimeout(callback, 500); };
-        idle(function () { preloadPreview(img); }, { timeout: 1800 });
-      }
       return;
     }
     if (img.dataset.critical === "true") {
@@ -235,7 +180,7 @@
     applyVideoMetadata(video, entry);
     addVideoPlayButton(video);
     addVideoQualityButton(video, entry);
-    if (videoObserver) videoObserver.observe(video);
+    video.preload = "none";
   }
 
   function prepare(root) {

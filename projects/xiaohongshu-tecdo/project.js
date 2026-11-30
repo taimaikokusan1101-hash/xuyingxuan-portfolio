@@ -28,17 +28,6 @@
     video.load();
   };
 
-  const videoObserver = "IntersectionObserver" in window
-    ? new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        const video = entry.target.querySelector("video");
-        loadVideo(video, entry.target.dataset.videoSrc);
-        videoObserver.unobserve(entry.target);
-      });
-    }, { rootMargin: "180px 0px", threshold: 0.01 })
-    : null;
-
   document.querySelectorAll(".video-slot").forEach((slot) => {
     const source = (slot.dataset.videoSrc || "").trim();
     if (!source) {
@@ -52,7 +41,7 @@
     video.controls = true;
     video.muted = true;
     video.playsInline = true;
-    video.preload = "metadata";
+    video.preload = "none";
     video.setAttribute("aria-label", label);
     if (poster) video.poster = poster;
 
@@ -70,8 +59,6 @@
     video.addEventListener("ended", () => { play.hidden = false; });
 
     slot.replaceChildren(video, play);
-    if (videoObserver) videoObserver.observe(slot);
-    else loadVideo(video, source);
   });
 
   const dialog = document.querySelector(".lightbox");

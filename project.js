@@ -49,6 +49,7 @@ if (!data) {
   document.querySelectorAll("[data-sound-toggle]").forEach((button) => {
     const video = button.parentElement.querySelector("video");
     button.addEventListener("click", () => {
+      if (window.PortfolioMedia) window.PortfolioMedia.hydrateVideo(video);
       video.muted = !video.muted;
       video.volume = 1;
       video.play().catch(() => {});

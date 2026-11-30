@@ -4,9 +4,9 @@ const categories = [
     title: "AI VIDEO CREATION",
     chinese: "AI影像创作",
     projects: [
-      { title: "吾茶白｜AI品牌宣传片", direction: "BEMYTEA · AI Brand Film", type: "品牌叙事 · IP角色叙事 · AI影像创作", href: "./collection/fountain-container.html", image: "./assets/optimized/bemytea/film/shots/07-1920-e97bb79e67.webp" },
-      { title: "奥德赛｜AI商业短视频", direction: "ODYSSEY · AI Commercial Short", type: "经典桥段再创作 · 品牌概念联名 · AI影像创作", href: "./collection/signal-noise.html", image: "./assets/ai-commercial-cover.png" },
-      { title: "雨咪power｜猫粮产品TVC", direction: "YUMI POWER · Product Commercial", type: "幻想式开场 · 剧情反转 · AI动画创作", href: "./collection/mild-weather.html", image: "./assets/ai-brand-film/home-hover.png" }
+      { title: "吾茶白｜AI品牌宣传片", direction: "BEMYTEA · AI Brand Film", type: "品牌叙事 · IP角色叙事 · AI影像创作", href: "./collection/fountain-container.html", image: "./assets/optimized/bemytea/film/shots/07-1920-e97bb79e67.webp", mobileImage: "./assets/home-mobile/bemytea.webp" },
+      { title: "奥德赛｜AI商业短视频", direction: "ODYSSEY · AI Commercial Short", type: "经典桥段再创作 · 品牌概念联名 · AI影像创作", href: "./collection/signal-noise.html", image: "./assets/ai-commercial-cover.webp", mobileImage: "./assets/home-mobile/aodesai.webp" },
+      { title: "雨咪power｜猫粮产品TVC", direction: "YUMI POWER · Product Commercial", type: "幻想式开场 · 剧情反转 · AI动画创作", href: "./collection/mild-weather.html", image: "./assets/ai-brand-film/home-hover.webp", mobileImage: "./assets/home-mobile/yumi.webp" }
     ]
   },
   {
@@ -14,8 +14,8 @@ const categories = [
     title: "COMMERCIAL VIDEO & CREATIVE PROCESS",
     chinese: "商业视频与创作流程",
     projects: [
-      { title: "小红书 × 钛动｜海外短视频内容工作流", direction: "REDNOTE × TEC-DO · Short-form Content Workflow", type: "素材筛选 · AI辅助制作 · 内容质检", href: "./projects/xiaohongshu-tecdo/index.html", image: "./assets/xiaohongshu-tecdo/home-hover-new.webp" },
-      { title: "携程 Trip TT｜剧情类商业短视频", direction: "TRIP TT · Narrative Commercial Shorts", type: "甲方脚本转化 · AI影像制作 · 广告情节融合", date: "2026", href: "./projects/trip-tt/index.html", image: "./assets/trip-tt/home-hover.webp" }
+      { title: "小红书 × 钛动｜海外短视频内容工作流", direction: "REDNOTE × TEC-DO · Short-form Content Workflow", type: "素材筛选 · AI辅助制作 · 内容质检", href: "./projects/xiaohongshu-tecdo/index.html", image: "./assets/xiaohongshu-tecdo/home-hover-new.webp", mobileImage: "./assets/home-mobile/xiaohongshu.webp" },
+      { title: "携程 Trip TT｜剧情类商业短视频", direction: "TRIP TT · Narrative Commercial Shorts", type: "甲方脚本转化 · AI影像制作 · 广告情节融合", date: "2026", href: "./projects/trip-tt/index.html", image: "./assets/trip-tt/home-hover.webp", mobileImage: "./assets/home-mobile/trip-tt.webp" }
     ]
   },
   {
@@ -23,8 +23,8 @@ const categories = [
     title: "CHARACTERS & VISUAL STORYTELLING",
     chinese: "角色与视觉叙事",
     projects: [
-      { title: "NEON RESONANCE｜虚拟乐队视觉企划", direction: "Virtual Band · Character & Graphic Design", type: "成员角色设定 · 乐队平面视觉 · AI视觉创作", href: "./projects/neon-resonance/index.html", image: "./assets/neon-resonance/scenes/10-band.png" },
-      { title: "莫光｜虚拟角色叙事视觉", direction: "MO GUANG · Character & Visual Narrative", type: "实验影像 · 感官叙事 · AI视觉创作", href: "./collection/the-listening-room.html", image: "./assets/mo-guang/1.jpg" }
+      { title: "NEON RESONANCE｜虚拟乐队视觉企划", direction: "Virtual Band · Character & Graphic Design", type: "成员角色设定 · 乐队平面视觉 · AI视觉创作", href: "./projects/neon-resonance/index.html", image: "./assets/neon-resonance/scenes/10-band.webp", mobileImage: "./assets/home-mobile/neon.webp" },
+      { title: "莫光｜虚拟角色叙事视觉", direction: "MO GUANG · Character & Visual Narrative", type: "实验影像 · 感官叙事 · AI视觉创作", href: "./collection/the-listening-room.html", image: "./assets/mo-guang/1.jpg", mobileImage: "./assets/home-mobile/moguang.webp" }
     ]
   },
   {
@@ -32,7 +32,7 @@ const categories = [
     title: "INTERACTIVE CREATION",
     chinese: "交互创作",
     projects: [
-      { title: "TOWER BATTLE｜Vibe Coding 互动游戏", direction: "Interactive Game · AI-assisted Coding", type: "游戏视觉 · 玩法与交互实现 · 迭代修改", date: "2026", href: "./projects/tower-battle/index.html", image: "./assets/tower-battle/home-hover.jpg" }
+      { title: "TOWER BATTLE｜Vibe Coding 互动游戏", direction: "Interactive Game · AI-assisted Coding", type: "游戏视觉 · 玩法与交互实现 · 迭代修改", date: "2026", href: "./projects/tower-battle/index.html", image: "./assets/tower-battle/home-hover.jpg", mobileImage: "./assets/home-mobile/tower-battle.webp" }
     ]
   }
 ];
@@ -41,7 +41,7 @@ const desktopList = document.querySelector(".desktop-list");
 const mobileGrid = document.querySelector(".mobile-grid");
 
 const projectMarkup = (project, mobile = false) => {
-  const visual = `<div class="project-image" aria-hidden="true"><img data-src="${project.image}" alt="" decoding="async"${mobile ? ' loading="lazy"' : ''} /></div>`;
+  const visual = `<div class="project-image" aria-hidden="true"><img data-src="${mobile && project.mobileImage ? project.mobileImage : project.image}" alt="" decoding="async"${mobile ? ' loading="lazy"' : ''} /></div>`;
   const date = Object.prototype.hasOwnProperty.call(project, "date") ? project.date : "2026";
   const pending = project.pending || !project.href;
   const content = `

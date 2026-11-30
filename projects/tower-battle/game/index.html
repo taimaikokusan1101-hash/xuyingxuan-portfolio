@@ -58,7 +58,7 @@ button.primary{background:linear-gradient(180deg,#4fb7ef,#167bc2);color:#fff;bor
 <video id="game-background-video" class="game-background-video" muted loop playsinline preload="auto" disablepictureinpicture aria-hidden="true" poster="assets/scenes/scene-background.jpg" src="assets/video/background-animation.mp4"></video>
 <canvas id="game" width="540" height="960" tabindex="0" aria-label="蓝塔在左，红塔在右。按住蓝炮，在上半圈拖动调整0到180度，拉远加力，收近减力，松手发射。键盘左右键调角度，上下键调力度，空格发射。"></canvas>
 <div id="victory-screen" class="victory-screen" hidden aria-label="蓝方胜利动画">
-<video id="victory-video" playsinline preload="auto" disablepictureinpicture poster="assets/video/victory-poster.jpg" src="assets/video/victory-animation.mp4" aria-label="蓝方士兵庆祝胜利"></video>
+<video id="victory-video" playsinline preload="none" disablepictureinpicture poster="assets/video/victory-poster.jpg" data-src="assets/video/victory-animation.mp4" aria-label="蓝方士兵庆祝胜利"></video>
 <button id="victory-play" class="victory-play" type="button" hidden>点击播放胜利动画</button>
 </div>
 <div id="status" class="sr-only" role="status" aria-live="polite"></div>
@@ -284,11 +284,19 @@ const gameBackground=createGameBackground();
 
 function createVictoryScreen(){
   const screen=document.getElementById('victory-screen'),video=document.getElementById('victory-video'),playButton=document.getElementById('victory-play');
-  let active=false,completed=false,prompt=false,pending=false,pageAway=false,parentVisible=true,attempt=0;
+  let active=false,completed=false,prompt=false,pending=false,pageAway=false,parentVisible=true,attempt=0,prepared=false;
+  function prepare(){
+    if(prepared)return;
+    prepared=true;
+    video.src=video.dataset.src;
+    delete video.dataset.src;
+    video.load();
+  }
   function showPrompt(value){prompt=value;playButton.hidden=!value;}
   function syncSound(){video.muted=gameAudio.snapshot().muted;}
   function play(){
     if(!active||completed||pending||document.hidden||pageAway||!parentVisible)return;
+    prepare();
     const token=++attempt;pending=true;showPrompt(false);syncSound();
     function rejected(){
       if(token!==attempt)return;
@@ -337,7 +345,7 @@ function createVictoryScreen(){
   window.addEventListener('pagehide',()=>{pageAway=true;pause();});
   window.addEventListener('pageshow',()=>{pageAway=false;resume();});
   syncSound();
-  return{show,hide,setVisible,snapshot:()=>({active,completed,parentVisible,paused:video.paused,prompt,currentTime:video.currentTime,duration:Number.isFinite(video.duration)?video.duration:null,muted:video.muted})};
+  return{show,hide,setVisible,snapshot:()=>({active,completed,parentVisible,prepared,paused:video.paused,prompt,currentTime:video.currentTime,duration:Number.isFinite(video.duration)?video.duration:null,muted:video.muted})};
 }
 const victoryScreen=createVictoryScreen();
 
